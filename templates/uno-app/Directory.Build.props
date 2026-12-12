@@ -4,6 +4,6 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
-    <UnoMvvmExpressVersion>1.0.1</UnoMvvmExpressVersion>
+    <UnoMvvmExpressVersion>1.0.2</UnoMvvmExpressVersion>
   </PropertyGroup>
 </Project>

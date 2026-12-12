@@ -4,8 +4,8 @@ Independent Uno Platform MVVM family. **1.0.0.** Aligned with the Plugin.Maui.MV
 
 ## Principles
 
-1. Core is UI-framework-free (`net10.0`).
-2. Host / Navigation / Dialogs target `net10.0;net10.0-desktop`.
+1. Core is UI-framework-free (`net10.0` and `net11.0`).
+2. Host / Navigation / Dialogs target `net10.0;net11.0;net10.0-desktop;net11.0-desktop`.
 3. ViewModels depend on `INavigator`, `IDialogs`, `IMainThread`.
 4. One navigator per `Window` (`IWindowContext` / `WindowNavigatorRegistry`).
 5. No sibling MauiEssentials `PackageReference`.

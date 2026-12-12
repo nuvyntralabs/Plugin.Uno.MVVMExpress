@@ -8,7 +8,7 @@ Modular MVVM application framework for Uno Platform.
 - Package prefix: `Plugin.Uno.MVVMExpress`
 - Catalog: https://github.com/nuvyntralabs/MauiEssentials
 - Status: **1.0.1**
-- TFMs: Core/Validation/Pagination/Testing `net10.0`; Host/Navigation/Dialogs `net10.0;net10.0-desktop`
+- TFMs: Core/Validation/Pagination/Testing `net10.0, net11.0`; Host/Navigation/Dialogs `net10.0, net11.0;net10.0-desktop, net11.0-desktop`
 
 ## When to consider this repository
 

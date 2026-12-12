@@ -21,7 +21,7 @@ await page.LoadMoreAsync();
 dotnet add package Plugin.Uno.MVVMExpress.Pagination
 ```
 
-Target framework: `net10.0`. Depends on [Core](https://www.nuget.org/packages/Plugin.Uno.MVVMExpress.Core). Version `1.0.1`.
+Target framework: `net10.0, net11.0`. Depends on [Core](https://www.nuget.org/packages/Plugin.Uno.MVVMExpress.Core). Version `1.0.2`.
 
 ## Related
 

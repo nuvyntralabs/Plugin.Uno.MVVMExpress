@@ -65,13 +65,7 @@ Uno Platform 6.4+ defaults new apps to .NET 10. Host / Navigation / Dialogs use 
 | WebAssembly | `net10.0-browserwasm` | Best-effort — build in CI if cheap; no WASM-only bugs block 1.0 |
 
 ```xml
-<TargetFrameworks>
-  net10.0;
-  net10.0-android;
-  net10.0-ios;
-  net10.0-windows10.0.19041.0;
-  net10.0-desktop
-</TargetFrameworks>
+<TargetFrameworks>net10.0;net11.0;net10.0-android;net11.0-android;net10.0-ios;net11.0-ios;net10.0-windows10.0.19041.0;net11.0-windows10.0.19041.0;net10.0-desktop;net11.0-desktop</TargetFrameworks>
 ```
 
 `net10.0` (no OS TFM) is the shared / test surface. Host APIs that need a window throw `FeatureNotSupportedException` there — same rule as MAUI.

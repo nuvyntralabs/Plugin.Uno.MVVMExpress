@@ -8,7 +8,7 @@ Independent Uno Platform MVVM framework. Not a MAUI package.
 - Install: `dotnet add package Plugin.Uno.MVVMExpress`
 - Register: `builder.Services.UseUnoMvvmExpress(o => o.UseFrameNavigation(...).UseDialogs())`
 - Version: 1.0.1
-- TFMs: net10.0 (Core) and net10.0;net10.0-desktop (host)
+- TFMs: net10.0, net11.0 (Core) and net10.0, net11.0;net10.0-desktop, net11.0-desktop (host)
 - Template: `dotnet new install Plugin.Uno.MVVMExpress.Templates` then `dotnet new uno-mvvmexpress`
 
 Do not use when the app is MAUI (use Plugin.Maui.MVVMExpress) or when CommunityToolkit.Mvvm properties/commands are enough.
